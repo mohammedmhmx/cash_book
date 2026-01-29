@@ -1,0 +1,55 @@
+name: cash_book
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0-200.1.beta
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State / Storage
+  get: ^4.7.3
+  get_storage: ^2.1.1
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+
+  # Database
+  sqflite: ^2.3.0
+
+  # UI
+  table_calendar: ^3.1.2
+  google_fonts: ^6.2.1
+  flutter_slidable: ^3.1.1
+
+  # Export / Share
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  excel: ^4.0.6
+  share_plus: ^10.1.2
+  file_picker: ^8.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
